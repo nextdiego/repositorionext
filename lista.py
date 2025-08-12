@@ -40,3 +40,5 @@ my_dict = {
 sorted_dict = dict(sorted(my_dict.items(), key=lambda item: item))
 
 print(sorted_dict)
+
+print("Encerrando aplicação...")
